@@ -1,0 +1,38 @@
+.button {
+  font: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+
+  border: 1px solid;
+  border-radius: 4px;
+
+  padding: 10px 22px;
+  min-width: 120px;
+
+  cursor: pointer;
+
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.rating {
+  background-color: #0a66c2;
+  border: #0a66c2;
+}
+
+.rating:hover,
+.rating:focus {
+  background-color: #004182;
+  border-color: #003060;
+}
+
+.reset {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.reset:hover,
+.reset:focus {
+  background-color: #bb2d3b;
+  border-color: #b02a37;
+}
